@@ -28,6 +28,7 @@ turis alien yang kecewa.
 
 ## Gate
 
+<!-- Catatan: entri ini dipilih lewat turnamen internal antar kandidat satu-liner; gate karakter 1-250 dan maks 2 kalimat dicek sebelum submit. -->
 - Jumlah karakter entri: **177** (dihitung termasuk spasi dan tanda baca).
 - Gate dari `RULES.txt`: 1–250 karakter, UTF-8, maksimal dua kalimat.
 - Entri lolos gate: 177 karakter, 2 kalimat.
